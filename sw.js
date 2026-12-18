@@ -1,5 +1,5 @@
 // Network-first: always try to get the latest page and library list; fall back to the last copy when offline.
-const CACHE = 'ccm-library-v1';
+const CACHE = 'ccm-library-v2';
 const CORE = ['./', './index.html', './library.json', './manifest.webmanifest', './icons/icon-192.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).catch(() => {})); });
 self.addEventListener('activate', e => {

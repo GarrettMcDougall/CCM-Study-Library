@@ -55,7 +55,9 @@ a.item:hover{background:var(--accent-soft)}
 .pending{opacity:.55}
 .empty{color:var(--muted);padding:30px 0;text-align:center}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
-.add-btn{margin-top:14px;background:var(--accent);color:#fff;border:0;border-radius:10px;padding:9px 16px;font-size:14px;font-weight:600;cursor:pointer}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.ghost-btn{background:transparent!important;color:var(--accent)!important;border:1.5px solid var(--accent)!important}
+.add-btn{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:9px 16px;font-size:14px;font-weight:600;cursor:pointer}
 .views{display:flex;background:var(--chip);border:1px solid var(--line);border-radius:10px;padding:3px;margin-bottom:10px}
 .views button{flex:1;border:0;background:transparent;color:var(--muted);padding:7px 0;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer}
 .views button[aria-selected=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
@@ -64,6 +66,8 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
 .sheet{background:var(--card);color:var(--ink);border-radius:14px;max-width:420px;width:100%;padding:22px}
 .sheet h3{margin:0 0 8px;font-size:18px}
 .sheet p{margin:0 0 10px}
+.sheet ol{margin:0 0 10px;padding-left:20px}
+.sheet li{margin:4px 0}
 .m-actions{display:flex;gap:10px;margin-top:16px}
 .m-actions .primary{flex:1;text-align:center;background:var(--accent);color:#fff;text-decoration:none;border-radius:10px;padding:11px;font-weight:600}
 .m-actions .ghost{flex:0 0 auto;background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:11px 16px;cursor:pointer}
@@ -74,7 +78,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
   <h1>McMaster CCM <span>Fellowship Library</span></h1>
   <p class="sub">Academic half-day lectures, journal club, guidelines and tools.</p>
   <div class="meta"><span id="count">Loading…</span><span id="updated"></span><a id="drive" href="#" target="_blank" rel="noopener">Open the Google Drive folder ↗</a></div>
-  <button class="add-btn" id="addBtn" type="button">+ Add files</button>
+  <div class="btn-row"><button class="add-btn" id="addBtn" type="button">+ Add files</button><button class="add-btn ghost-btn" id="installBtn" type="button">Add Device Shortcut</button></div>
 </div></header>
 
 <div class="controls"><div class="wrap">
@@ -89,6 +93,15 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
 
 <main><div class="wrap" id="out"></div></main>
 <footer>Updated automatically each Friday.</footer>
+
+<div class="modal" id="imodal" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="iTitle">
+    <h3 id="iTitle">Add a shortcut to this device</h3>
+    <div id="iSteps"></div>
+    <p class="small">The shortcut always opens the latest version of the library.</p>
+    <div class="m-actions"><button type="button" class="ghost" id="iClose" style="flex:1">Got it</button></div>
+  </div>
+</div>
 
 <div class="modal" id="modal" hidden>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mTitle">
@@ -111,7 +124,22 @@ const modal=document.getElementById('modal');
 document.getElementById('addBtn').onclick=()=>{modal.hidden=false};
 document.getElementById('mClose').onclick=()=>{modal.hidden=true};
 modal.addEventListener('click',e=>{if(e.target===modal)modal.hidden=true});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.hidden=true});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){modal.hidden=true;imodal.hidden=true}});
+const imodal=document.getElementById('imodal'),installBtn=document.getElementById('installBtn');let deferredPrompt=null;
+const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+if(standalone)installBtn.hidden=true;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e});
+window.addEventListener('appinstalled',()=>{installBtn.hidden=true;deferredPrompt=null});
+function steps(){const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),
+  android=/Android/.test(ua),safari=/Safari/.test(ua)&&!/Chrome|CriOS|FxiOS|EdgiOS|Android/.test(ua);
+  if(ios)return '<ol><li>Tap the <strong>Share</strong> button (square with an arrow).</li><li>Scroll down and tap <strong>Add to Home Screen</strong>.</li><li>Tap <strong>Add</strong>.</li></ol>'+(safari?'':'<p class="small">If you don\'t see it, open this page in Safari first.</p>');
+  if(android)return '<ol><li>Tap the <strong>⋮</strong> menu in the browser.</li><li>Tap <strong>Add to Home screen</strong> or <strong>Install app</strong>.</li><li>Tap <strong>Install</strong>/<strong>Add</strong>.</li></ol>';
+  if(safari)return '<ol><li>In the menu bar, choose <strong>File → Add to Dock…</strong></li><li>Click <strong>Add</strong>.</li></ol>';
+  return '<ol><li>Click the <strong>install</strong> icon at the right end of the address bar, or open the browser menu and choose <strong>Install CCM Library</strong> / <strong>Save and share → Create shortcut</strong>.</li><li>Confirm.</li></ol>';}
+installBtn.onclick=async()=>{if(deferredPrompt){deferredPrompt.prompt();const r=await deferredPrompt.userChoice;deferredPrompt=null;if(r.outcome==='accepted')installBtn.hidden=true;return}
+  document.getElementById('iSteps').innerHTML=steps();imodal.hidden=false};
+document.getElementById('iClose').onclick=()=>{imodal.hidden=true};
+imodal.addEventListener('click',e=>{if(e.target===imodal)imodal.hidden=true});
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmtDate=d=>new Date(d+'T12:00:00').toLocaleDateString('en-CA',{year:'numeric',month:'short',day:'numeric'});
 function isNew(it){const u=new Date(state.lib.updated+'T12:00:00');return (u-new Date(it.added+'T12:00:00'))/864e5<7 && state.lib.items.some(x=>x.added!==it.added)}
