@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>McMaster CCM Fellowship Library</title>
+<meta name="theme-color" content="#7a1f2b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CCM Library">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="description" content="Study library for McMaster Critical Care Medicine fellows: academic half-day lectures, journal club, guidelines and tools.">
+<style>
+:root{
+  --bg:#f6f5f2;--card:#fff;--ink:#1d2327;--muted:#5d666d;--line:#e3e0da;
+  --accent:#7a1f2b;--accent-soft:#f4e6e8;--chip:#efece6;--new:#1f6f4a;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#15181a;--card:#1d2124;--ink:#e9ecee;--muted:#9aa3a9;--line:#2c3236;
+  --accent:#e38a96;--accent-soft:#3a2327;--chip:#262b2f;--new:#6fd3a2}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:inherit}
+header{padding:28px 20px 18px;border-bottom:1px solid var(--line);background:var(--card)}
+.wrap{max-width:980px;margin:0 auto}
+h1{font-size:24px;margin:0 0 4px;letter-spacing:-.01em}
+h1 span{color:var(--accent)}
+.sub{color:var(--muted);margin:0}
+.meta{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:13px;color:var(--muted)}
+.meta a{color:var(--accent);font-weight:600;text-decoration:none}
+.controls{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 20px;border-bottom:1px solid var(--line)}
+input[type=search]{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:16px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip .n{opacity:.65;margin-left:4px}
+main{padding:8px 20px 60px}
+section{margin-top:26px}
+section h2{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+section h2 a{font-size:12px;text-transform:none;letter-spacing:0;color:var(--accent);text-decoration:none;font-weight:600;white-space:nowrap}
+.list{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.item{display:flex;gap:12px;padding:12px 14px;border-top:1px solid var(--line);text-decoration:none;align-items:flex-start}
+.item:first-child{border-top:0}
+a.item:hover{background:var(--accent-soft)}
+.fmt{flex:0 0 46px;font-size:11px;font-weight:700;text-align:center;padding:4px 0;border-radius:6px;background:var(--chip);color:var(--muted);margin-top:2px}
+.body{min-width:0}
+.title{font-weight:600}
+.small{font-size:13px;color:var(--muted)}
+.tag-new{display:inline-block;font-size:11px;font-weight:700;color:var(--new);border:1px solid currentColor;border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:1px}
+.pending{opacity:.55}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:20px}
+.add-btn{margin-top:14px;background:var(--accent);color:#fff;border:0;border-radius:10px;padding:9px 16px;font-size:14px;font-weight:600;cursor:pointer}
+.views{display:flex;background:var(--chip);border:1px solid var(--line);border-radius:10px;padding:3px;margin-bottom:10px}
+.views button{flex:1;border:0;background:transparent;color:var(--muted);padding:7px 0;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer}
+.views button[aria-selected=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:20px;z-index:20}
+.modal[hidden]{display:none}
+.sheet{background:var(--card);color:var(--ink);border-radius:14px;max-width:420px;width:100%;padding:22px}
+.sheet h3{margin:0 0 8px;font-size:18px}
+.sheet p{margin:0 0 10px}
+.m-actions{display:flex;gap:10px;margin-top:16px}
+.m-actions .primary{flex:1;text-align:center;background:var(--accent);color:#fff;text-decoration:none;border-radius:10px;padding:11px;font-weight:600}
+.m-actions .ghost{flex:0 0 auto;background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:11px 16px;cursor:pointer}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>McMaster CCM <span>Fellowship Library</span></h1>
+  <p class="sub">Academic half-day lectures, journal club, guidelines and tools.</p>
+  <div class="meta"><span id="count">Loading…</span><span id="updated"></span><a id="drive" href="#" target="_blank" rel="noopener">Open the Google Drive folder ↗</a></div>
+  <button class="add-btn" id="addBtn" type="button">+ Add files</button>
+</div></header>
+
+<div class="controls"><div class="wrap">
+  <div class="views" role="tablist" aria-label="View">
+    <button role="tab" id="vTopic" aria-selected="true">By topic</button>
+    <button role="tab" id="vDate" aria-selected="false">By AHD date</button>
+  </div>
+  <input id="q" type="search" placeholder="Search titles, presenters, sessions…" autocomplete="off">
+  <div class="chips" id="domains" role="group" aria-label="Topic"></div>
+  <div class="chips" id="types" role="group" aria-label="Type"></div>
+</div></div>
+
+<main><div class="wrap" id="out"></div></main>
+<footer>Updated automatically each Friday.</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <h3 id="mTitle">Add files to the library</h3>
+    <p>Upload your slides, handouts, articles or notes to the <strong>To Be Sorted</strong> folder in Google Drive. Each Friday they're sorted into the right topic and linked here automatically.</p>
+    <p class="small">Tip: a clear file name helps, e.g. "AHD 2027-01-12 – Massive PE (Dr. Smith).pdf". Please remove any patient information first.</p>
+    <div class="m-actions">
+      <a class="primary" id="uploadLink" href="#" target="_blank" rel="noopener">Google Drive</a>
+      <button type="button" class="ghost" id="mClose">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const state={q:'',domain:'All',type:'All',view:'topic',lib:null};
+function setView(v){state.view=v;document.getElementById('vTopic').setAttribute('aria-selected',v==='topic');document.getElementById('vDate').setAttribute('aria-selected',v==='date');if(state.lib)render()}
+document.getElementById('vTopic').onclick=()=>setView('topic');
+document.getElementById('vDate').onclick=()=>setView('date');
+const modal=document.getElementById('modal');
+document.getElementById('addBtn').onclick=()=>{modal.hidden=false};
+document.getElementById('mClose').onclick=()=>{modal.hidden=true};
+modal.addEventListener('click',e=>{if(e.target===modal)modal.hidden=true});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.hidden=true});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtDate=d=>new Date(d+'T12:00:00').toLocaleDateString('en-CA',{year:'numeric',month:'short',day:'numeric'});
+function isNew(it){const u=new Date(state.lib.updated+'T12:00:00');return (u-new Date(it.added+'T12:00:00'))/864e5<7 && state.lib.items.some(x=>x.added!==it.added)}
+function chip(el,label,n,active,on){const b=document.createElement('button');b.className='chip';b.setAttribute('aria-pressed',active);b.innerHTML=esc(label)+(n!=null?`<span class="n">${n}</span>`:'');b.onclick=on;el.appendChild(b)}
+function matches(it){
+  if(state.domain!=='All'&&it.domain!==state.domain)return false;
+  if(state.type!=='All'&&it.type!==state.type)return false;
+  if(!state.q)return true;
+  const h=[it.title,it.presenter,it.session,it.domain,it.type].join(' ').toLowerCase();
+  return state.q.toLowerCase().split(/\s+/).every(w=>h.includes(w));
+}
+function row(it){
+  const meta=(state.view==='date'?[it.type,it.presenter,it.domain]:[fmtDate(it.date),it.type,it.presenter,it.session]).filter(Boolean).map(esc).join(' · ');
+  const badge=isNew(it)?'<span class="tag-new">NEW</span>':'';
+  if(it.pending||!it.url)return `<div class="item pending"><div class="fmt">${esc(it.format)}</div><div class="body"><div class="title">${esc(it.title)}</div><div class="small">${meta} · coming soon</div></div></div>`;
+  return `<a class="item" href="${esc(it.url)}" target="_blank" rel="noopener"><div class="fmt">${esc(it.format)}</div><div class="body"><div class="title">${esc(it.title)}${badge}</div><div class="small">${meta}</div></div></a>`;
+}
+function render(){
+  const L=state.lib, items=L.items.filter(matches);
+  const dEl=document.getElementById('domains'),tEl=document.getElementById('types');dEl.innerHTML='';tEl.innerHTML='';
+  const pool=L.items.filter(it=>state.type==='All'||it.type===state.type);
+  chip(dEl,'All topics',pool.length,state.domain==='All',()=>{state.domain='All';render()});
+  L.domains.forEach(d=>{const n=pool.filter(i=>i.domain===d.name).length;if(n)chip(dEl,d.name,n,state.domain===d.name,()=>{state.domain=d.name;render()})});
+  const types=[...new Set(L.items.map(i=>i.type))].sort();
+  chip(tEl,'All types',null,state.type==='All',()=>{state.type='All';render()});
+  types.forEach(t=>chip(tEl,t,null,state.type===t,()=>{state.type=t;render()}));
+  const out=document.getElementById('out');let html='';
+  const fresh=items.filter(isNew);
+  if(fresh.length&&!state.q&&state.domain==='All')html+=`<section><h2>New this week</h2><div class="list">${fresh.map(row).join('')}</div></section>`;
+  if(state.view==='date'){
+    const dates=[...new Set(items.map(i=>i.date))].sort().reverse();
+    dates.forEach(d=>{const g=items.filter(i=>i.date===d);
+      const sessions=[...new Set(g.map(i=>i.session).filter(Boolean))].join(' · ');
+      const day=new Date(d+'T12:00:00').toLocaleDateString('en-CA',{weekday:'short',year:'numeric',month:'short',day:'numeric'});
+      html+=`<section><h2><span>${esc(day)}</span></h2><p class="small" style="margin:-4px 0 8px">${esc(sessions)}</p><div class="list">${g.map(row).join('')}</div></section>`});
+  } else {
+  L.domains.forEach(d=>{const g=items.filter(i=>i.domain===d.name);if(!g.length)return;
+    html+=`<section><h2><span>${esc(d.name)}</span><a href="${esc(d.folder)}" target="_blank" rel="noopener">Folder ↗</a></h2><div class="list">${g.map(row).join('')}</div></section>`});
+  }
+  out.innerHTML=html||'<p class="empty">Nothing matches that search.</p>';
+}
+fetch('library.json',{cache:'no-store'}).then(r=>r.json()).then(lib=>{
+  state.lib=lib;
+  document.getElementById('count').textContent=lib.items.length+' resources';
+  document.getElementById('updated').textContent='Updated '+fmtDate(lib.updated);
+  document.getElementById('drive').href=lib.driveRoot;
+  document.getElementById('uploadLink').href=lib.uploadFolder||lib.driveRoot;
+  render();
+}).catch(()=>{document.getElementById('out').innerHTML='<p class="empty">Could not load the library index.</p>'});
+function load(){return fetch('library.json',{cache:'no-store'}).then(r=>r.json()).then(lib=>{state.lib=lib;
+  document.getElementById('count').textContent=lib.items.length+' resources';
+  document.getElementById('updated').textContent='Updated '+fmtDate(lib.updated);render();}).catch(()=>{});}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&state.lib)load()});
+if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+let t;document.getElementById('q').addEventListener('input',e=>{clearTimeout(t);t=setTimeout(()=>{state.q=e.target.value.trim();render()},120)});
+</script>
+</body>
+</html>

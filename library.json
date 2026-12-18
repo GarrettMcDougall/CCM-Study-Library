@@ -1,0 +1,627 @@
+{
+ "updated": "2026-12-18",
+ "driveRoot": "https://drive.google.com/drive/folders/19KT9BwLynX-yA0ScEHztL2nafio-ISR6",
+ "domains": [
+  {
+   "name": "Resuscitation & Shock",
+   "folder": "https://drive.google.com/drive/folders/1Z4xyTdnKtQdvSKOaa3DQqJs8PReI10A8"
+  },
+  {
+   "name": "Airway & Mechanical Ventilation",
+   "folder": "https://drive.google.com/drive/folders/1WW44pE2eECh_c9OEAHtMPDRmJoI2pGvD"
+  },
+  {
+   "name": "Cardiovascular & Hemodynamics",
+   "folder": "https://drive.google.com/drive/folders/1W8Ml7GkpH7aoNoMrSpkhGTE--BUaQr_Y"
+  },
+  {
+   "name": "Neurocritical Care",
+   "folder": "https://drive.google.com/drive/folders/18SbHqhQKKnpnjqZWWbvt-ztfVNN_WI7z"
+  },
+  {
+   "name": "Renal, Fluids & CRRT",
+   "folder": "https://drive.google.com/drive/folders/1IGE5E5Vou5gYjMplCweZpclIgrb8zy11"
+  },
+  {
+   "name": "Infectious Disease & Sepsis",
+   "folder": "https://drive.google.com/drive/folders/1c3JaTFaBh2RZKh0iWz4c-xTRh9n9u8xk"
+  },
+  {
+   "name": "GI, Liver & Nutrition",
+   "folder": "https://drive.google.com/drive/folders/11PIWQAQYkdhXK_j2QHC5A0TGqsTgqSMp"
+  },
+  {
+   "name": "Hematology & Transfusion",
+   "folder": "https://drive.google.com/drive/folders/11mLLnmRHfVJ8eW-G6aslueYsP7gBYO3i"
+  },
+  {
+   "name": "Trauma & Surgical Critical Care",
+   "folder": "https://drive.google.com/drive/folders/1vg8A5qsqWbETCwtq2TUYy7v08SS8ELQ6"
+  },
+  {
+   "name": "Toxicology, Endocrine & Metabolic",
+   "folder": "https://drive.google.com/drive/folders/1ooG1gCIxozjgt6g_nQ-ZD5_OOgyZ7B1Z"
+  },
+  {
+   "name": "Pharmacology, Sedation & Analgesia",
+   "folder": "https://drive.google.com/drive/folders/1fLdPuNe1NZnaaeqbQ-v77z25TvIs5LNN"
+  },
+  {
+   "name": "Ethics, Communication & End-of-Life",
+   "folder": "https://drive.google.com/drive/folders/1Xl9x_xM8ks4wnSyvFzoQ5IqwgmSaz9z5"
+  },
+  {
+   "name": "Research Methods & Evidence",
+   "folder": "https://drive.google.com/drive/folders/1BGBLLxE7nwh0ZNa9jlNTQ6ZL1LIUO0jb"
+  },
+  {
+   "name": "Journal Club",
+   "folder": "https://drive.google.com/drive/folders/1nzsfGoCTFKppnaDG7WDfguG2ikg6jvw6"
+  },
+  {
+   "name": "Quality, Safety & Leadership",
+   "folder": "https://drive.google.com/drive/folders/1OYdsPRAoK_stzciLwWcFOMd1yDF_gGVx"
+  },
+  {
+   "name": "Program & Curriculum",
+   "folder": "https://drive.google.com/drive/folders/1QT3xFOGXyYAk5ZM4DRPaqLLYm3eieRah"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://sim.rtmaven.com/",
+   "title": "Ventilator simulator (RT Maven)",
+   "date": "2026-12-08",
+   "domain": "Airway & Mechanical Ventilation",
+   "type": "Simulator",
+   "presenter": "",
+   "session": "AHD: Airway / exam take-up",
+   "format": "Link",
+   "url": "https://sim.rtmaven.com/",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "https://pie.med.utoronto.ca/VB/index.htm",
+   "title": "Virtual bronchoscopy simulator (U of T PIE)",
+   "date": "2026-12-08",
+   "domain": "Airway & Mechanical Ventilation",
+   "type": "Simulator",
+   "presenter": "",
+   "session": "AHD: Airway / exam take-up",
+   "format": "Link",
+   "url": "https://pie.med.utoronto.ca/VB/index.htm",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "https://coemv.blog/",
+   "title": "Centre of Excellence in Mechanical Ventilation – blog & cases",
+   "date": "2026-12-08",
+   "domain": "Airway & Mechanical Ventilation",
+   "type": "Website",
+   "presenter": "",
+   "session": "AHD: Airway / exam take-up",
+   "format": "Link",
+   "url": "https://coemv.blog/",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326703/",
+   "title": "Patient–ventilator asynchrony – review (PMC)",
+   "date": "2026-12-08",
+   "domain": "Airway & Mechanical Ventilation",
+   "type": "Journal article",
+   "presenter": "",
+   "session": "AHD: Airway / exam take-up",
+   "format": "Link",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326703/",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "https://coemv.blog/what-form-of-asynchrony-do-you-see/",
+   "title": "What form of asynchrony do you see? (COEMV)",
+   "date": "2026-12-08",
+   "domain": "Airway & Mechanical Ventilation",
+   "type": "Website",
+   "presenter": "",
+   "session": "AHD: Airway / exam take-up",
+   "format": "Link",
+   "url": "https://coemv.blog/what-form-of-asynchrony-do-you-see/",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "https://derangedphysiology.com/main/required-reading/respiratory-intensive-care/Chapter-627/patient-ventilator-dyssynchrony",
+   "title": "Patient–ventilator dyssynchrony (Deranged Physiology)",
+   "date": "2026-12-08",
+   "domain": "Airway & Mechanical Ventilation",
+   "type": "Website",
+   "presenter": "",
+   "session": "AHD: Airway / exam take-up",
+   "format": "Link",
+   "url": "https://derangedphysiology.com/main/required-reading/respiratory-intensive-care/Chapter-627/patient-ventilator-dyssynchrony",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1H3l1JJRCCye0gIr7s_ePzaErClzwMfn-",
+   "title": "JC 2026-11-17 – Agenda (SODa-BIC; VASSPR)",
+   "date": "2026-11-17",
+   "domain": "Journal Club",
+   "type": "Journal club agenda",
+   "presenter": "CCM Program",
+   "session": "CCM Journal Club",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1H3l1JJRCCye0gIr7s_ePzaErClzwMfn-/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1i5WZMjrwaWNYZiJsR-M-sqawlIv2YYEn",
+   "title": "SODa-BIC – Sodium Bicarbonate for Metabolic Acidosis and Shock (NEJM 2026)",
+   "date": "2026-11-17",
+   "domain": "Resuscitation & Shock",
+   "type": "Journal article",
+   "presenter": "Presenter: Dr. Achieng Tago",
+   "session": "CCM Journal Club",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1i5WZMjrwaWNYZiJsR-M-sqawlIv2YYEn/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1Y2KpixWfyv46bFGhQZBvGuF6zaSVv9-g",
+   "title": "VASSPR – Vasopressin Initiation Threshold in Septic Shock (JAMA 2026)",
+   "date": "2026-11-17",
+   "domain": "Resuscitation & Shock",
+   "type": "Journal article",
+   "presenter": "Presenter: Dr. Bri Lago",
+   "session": "CCM Journal Club",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1Y2KpixWfyv46bFGhQZBvGuF6zaSVv9-g/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "pending-grade",
+   "title": "Intro to GRADE – AHD slides (Dr. Kim Lewis)",
+   "date": "2026-11-17",
+   "domain": "Research Methods & Evidence",
+   "type": "Lecture slides",
+   "presenter": "Dr. Kim Lewis",
+   "session": "AHD: Research in Progress",
+   "format": "PPTX",
+   "url": "",
+   "pending": true,
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1rsQBfyoSNW6yqg8ubNB9ojlbOBUsofbz",
+   "title": "CRRT Dose Calculator – Low Concentration Citrate",
+   "date": "2026-11-05",
+   "domain": "Renal, Fluids & CRRT",
+   "type": "Tool / calculator",
+   "presenter": "Dr. Julian Owen",
+   "session": "AHD: CRRT",
+   "format": "XLSM",
+   "url": "https://drive.google.com/file/d/1rsQBfyoSNW6yqg8ubNB9ojlbOBUsofbz/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1vr7A2NP7LjtppOU2cig4hnl-jk2Rgnao",
+   "title": "CRRT Dose Calculator – No Anticoagulation or Heparin",
+   "date": "2026-11-05",
+   "domain": "Renal, Fluids & CRRT",
+   "type": "Tool / calculator",
+   "presenter": "Dr. Julian Owen",
+   "session": "AHD: CRRT",
+   "format": "XLSM",
+   "url": "https://drive.google.com/file/d/1vr7A2NP7LjtppOU2cig4hnl-jk2Rgnao/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1jHrj2jXpY9fKHkaFqHdtdnSe2PZLJFPX",
+   "title": "CRRT – AHD slides (Dr. Julian Owen)",
+   "date": "2026-11-03",
+   "domain": "Renal, Fluids & CRRT",
+   "type": "Lecture slides",
+   "presenter": "Dr. Julian Owen",
+   "session": "AHD: CRRT",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1jHrj2jXpY9fKHkaFqHdtdnSe2PZLJFPX/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1i0E2aTX7X8j32vyqkqZByhzasPIpF1Z8",
+   "title": "CRRT Calculator MY (version 2)",
+   "date": "2026-11-03",
+   "domain": "Renal, Fluids & CRRT",
+   "type": "Tool / calculator",
+   "presenter": "",
+   "session": "Fellow-shared",
+   "format": "XLSB",
+   "url": "https://drive.google.com/file/d/1i0E2aTX7X8j32vyqkqZByhzasPIpF1Z8/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1ditpKb6p1mDoCZh88zVjRbnkEV2cNrlH",
+   "title": "CRRT Calculator 2016",
+   "date": "2026-11-03",
+   "domain": "Renal, Fluids & CRRT",
+   "type": "Tool / calculator",
+   "presenter": "",
+   "session": "Fellow-shared",
+   "format": "XLSM",
+   "url": "https://drive.google.com/file/d/1ditpKb6p1mDoCZh88zVjRbnkEV2cNrlH/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1Wjhykq0HDJWFxlTgGbHnpAO7sOHYoO4C",
+   "title": "CRRT Calculator – Regional Citrate",
+   "date": "2026-11-03",
+   "domain": "Renal, Fluids & CRRT",
+   "type": "Tool / calculator",
+   "presenter": "",
+   "session": "Fellow-shared",
+   "format": "XLSM",
+   "url": "https://drive.google.com/file/d/1Wjhykq0HDJWFxlTgGbHnpAO7sOHYoO4C/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1eZuOiUicAMHXVJp1PTPYiAk3XXHhLkel",
+   "title": "Pulmonary Artery Catheter – AHD slides (Dr. Craig Ainsworth)",
+   "date": "2026-10-27",
+   "domain": "Cardiovascular & Hemodynamics",
+   "type": "Lecture slides",
+   "presenter": "Dr. Craig Ainsworth",
+   "session": "AHD",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1eZuOiUicAMHXVJp1PTPYiAk3XXHhLkel/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1kU01hpy_WDE8bilmsqLSCi4_UesKCzTS",
+   "title": "JC 2026-09-29 – Agenda (MARCH; ARISE-FLUIDS)",
+   "date": "2026-09-29",
+   "domain": "Journal Club",
+   "type": "Journal club agenda",
+   "presenter": "CCM Program",
+   "session": "CCM Journal Club",
+   "format": "DOCX",
+   "url": "https://drive.google.com/file/d/1kU01hpy_WDE8bilmsqLSCi4_UesKCzTS/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1DKYOJ7pRx-CPjE6Jy7D2EGHnRJEvBklF",
+   "title": "Users' Guides Ch 7.1 – Therapy (Randomized Trials)",
+   "date": "2026-09-29",
+   "domain": "Research Methods & Evidence",
+   "type": "Reading",
+   "presenter": "JAMA Users' Guides",
+   "session": "CCM Journal Club",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1DKYOJ7pRx-CPjE6Jy7D2EGHnRJEvBklF/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1kZ7usBDj7x316d0Hka-wVr0ePjgpc0mt",
+   "title": "MARCH – Carbocisteine or Hypertonic Saline for Acute Respiratory Failure (NEJM 2026)",
+   "date": "2026-09-29",
+   "domain": "Airway & Mechanical Ventilation",
+   "type": "Journal article",
+   "presenter": "Presenter: Dr. Sara Al-Rasbi",
+   "session": "CCM Journal Club",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1kZ7usBDj7x316d0Hka-wVr0ePjgpc0mt/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "11uu6Rk2Pt90_6r7sjFKwC-ikeXN7w-7j",
+   "title": "ARISE-FLUIDS – Vasopressors or Fluids in Early Septic Shock (NEJM 2026)",
+   "date": "2026-09-29",
+   "domain": "Resuscitation & Shock",
+   "type": "Journal article",
+   "presenter": "Presenter: Dr. Suraj Gopinathbirla",
+   "session": "CCM Journal Club",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/11uu6Rk2Pt90_6r7sjFKwC-ikeXN7w-7j/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "goffi-tbi",
+   "title": "Neurosurgical Emergencies / TBI – AHD slides (Dr. Alberto Goffi)",
+   "date": "2026-09-01",
+   "domain": "Neurocritical Care",
+   "type": "Lecture slides",
+   "presenter": "Dr. Alberto Goffi",
+   "session": "AHD: Neurosurgical emergencies",
+   "format": "Link",
+   "url": "https://www.dropbox.com/scl/fi/hce5r1m8gvveoh7anolju/2026_TBI_HAMILTON_Goffi_AllSlides.pdf?rlkey=92h90dow03l4csalgih92qn34&dl=0",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "pending-tbi",
+   "title": "TBI & Neurocritical Care – AI-generated summary of Dr. Goffi’s session",
+   "date": "2026-09-01",
+   "domain": "Neurocritical Care",
+   "type": "Summary",
+   "presenter": "CCM Chiefs",
+   "session": "AHD: Neurosurgical emergencies",
+   "format": "PDF",
+   "url": "",
+   "pending": true,
+   "added": "2026-12-18"
+  },
+  {
+   "id": "10iG7xH3n-ioNEPxNi6jnZBXaB8JlLVCQ",
+   "title": "CCM RT Curriculum Expectations 2024",
+   "date": "2026-08-11",
+   "domain": "Program & Curriculum",
+   "type": "Program document",
+   "presenter": "CCM Chiefs",
+   "session": "Fellow update",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/10iG7xH3n-ioNEPxNi6jnZBXaB8JlLVCQ/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1xI1YYhaldAq7DEfJB_WOgwSJZDsTZ-I7",
+   "title": "AAST-WJES – Cervical Vascular Injuries (JTACS 2026)",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1xI1YYhaldAq7DEfJB_WOgwSJZDsTZ-I7/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1-63t6va8blLtQ9WlCHKY0jaO9Jw3xtMM",
+   "title": "AAST-WJES – Major Thoracic Vascular Injuries (JTACS 2026)",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1-63t6va8blLtQ9WlCHKY0jaO9Jw3xtMM/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1R4VxP9H7i0fo9HSnJ3_1XWFiyuPzbN2k",
+   "title": "Acute Management of Spinal Fractures – What You Need to Know",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1R4VxP9H7i0fo9HSnJ3_1XWFiyuPzbN2k/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1RskDClEI7sF2lCDeq2hLnonjoXj3FP-W",
+   "title": "Antibiotic Prophylaxis in Trauma – International Guideline",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1RskDClEI7sF2lCDeq2hLnonjoXj3FP-W/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1D2y1waDjo07VceOH-nE03rVdaMarrp-p",
+   "title": "EAST CPG – Intimate Partner Violence",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1D2y1waDjo07VceOH-nE03rVdaMarrp-p/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1RZsDnSF6fnwJFq6ivkqInRpsZ3nUeNXY",
+   "title": "EAST CPG – Renal Trauma",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1RZsDnSF6fnwJFq6ivkqInRpsZ3nUeNXY/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1fTXRqvTNONCx46CJ-7MCUrFsix-ldmPV",
+   "title": "EBRS – Whole Blood (CJS 2025)",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1fTXRqvTNONCx46CJ-7MCUrFsix-ldmPV/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1CV3s2hOwMnEf3bcflipyjsQCSWnlEeME",
+   "title": "Liver Injury – Need to Know (JTACS 2026)",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1CV3s2hOwMnEf3bcflipyjsQCSWnlEeME/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1m1Gs9DcgkiOZCZiOXIq9YqrGnVI3coLm",
+   "title": "Pelvic Fracture Bleeding Control (JTACS 2025)",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1m1Gs9DcgkiOZCZiOXIq9YqrGnVI3coLm/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "11WR_2Yba-QuEs8uhGqiNcYJx1aiJbMfI",
+   "title": "Penetrating Neck Trauma – Comprehensive Review",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/11WR_2Yba-QuEs8uhGqiNcYJx1aiJbMfI/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1hKxFx_iEZPWgrLWVKUzFZ_tlxRG3cZge",
+   "title": "Penetrating Cardiac Injuries – What You Need to Know",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1hKxFx_iEZPWgrLWVKUzFZ_tlxRG3cZge/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1us7Vure_U5Xy5qlgfQMltQWRGL6aismk",
+   "title": "Prehospital Whole Blood in Civilian Trauma",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1us7Vure_U5Xy5qlgfQMltQWRGL6aismk/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1QuMr7PYpdv_XDTAHvuYT3hfolraq9Tk9",
+   "title": "Pneumothorax & Hemothorax – Need to Know (JTACS 2026)",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1QuMr7PYpdv_XDTAHvuYT3hfolraq9Tk9/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1m0JTqArrC3caAl039gzKc9UJizw0kgNg",
+   "title": "Selective Nonoperative Management of Abdominal Trauma",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1m0JTqArrC3caAl039gzKc9UJizw0kgNg/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "10uImytONUttHArhbeT46PsM2x2HSt_D9",
+   "title": "Diagnosis and Management of Acute Traumatic Injury",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/10uImytONUttHArhbeT46PsM2x2HSt_D9/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "13exejidD1NohBE67Gjniby0_6vEO28LW",
+   "title": "Tranexamic Acid in Trauma – Joint Position Statement",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/13exejidD1NohBE67Gjniby0_6vEO28LW/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1gHrT4gHImZPw-UiDi1iOEsumzOl_-FAp",
+   "title": "Trauma in Pregnancy – Systematic Review",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1gHrT4gHImZPw-UiDi1iOEsumzOl_-FAp/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1llhlpU_hJPOuvT0Cdvu3orthfwGby0L_",
+   "title": "WTA Critical Decisions in Trauma",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1llhlpU_hJPOuvT0Cdvu3orthfwGby0L_/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1gkAQvg-mpH3TeNshBW8vVDW5h2LWiyBr",
+   "title": "WTA CDT – Penetrating Thoracic Injury (JTACS 2026)",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1gkAQvg-mpH3TeNshBW8vVDW5h2LWiyBr/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1Z5_H9sinqzEacRuItaymyx2442xoFTAU",
+   "title": "AAST-ACS COT Consensus – Management of Rib Fractures",
+   "date": "2026-08-04",
+   "domain": "Trauma & Surgical Critical Care",
+   "type": "Reading",
+   "presenter": "Dr. Paul Engels",
+   "session": "AHD: Trauma Resuscitation (Dr. Engels) – reading package",
+   "format": "PDF",
+   "url": "https://drive.google.com/file/d/1Z5_H9sinqzEacRuItaymyx2442xoFTAU/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "1NiSzxT7oYr75piK18_2KHLxYuUzfYrOv",
+   "title": "Ventilation Essentials Review Sheet (Dr. Ligori)",
+   "date": "2026-07-21",
+   "domain": "Airway & Mechanical Ventilation",
+   "type": "Handout",
+   "presenter": "Dr. Tania Ligori",
+   "session": "AHD: Ventilation 101",
+   "format": "DOCX",
+   "url": "https://drive.google.com/file/d/1NiSzxT7oYr75piK18_2KHLxYuUzfYrOv/view",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "ccm-learner-site",
+   "title": "CCM Learner Website (schedules, policies, AHD info)",
+   "date": "2026-06-16",
+   "domain": "Program & Curriculum",
+   "type": "Website",
+   "presenter": "CCM Program",
+   "session": "Program",
+   "format": "Link",
+   "url": "https://sites.google.com/medportal.ca/ccm/home/important-dates",
+   "added": "2026-12-18"
+  }
+ ],
+ "uploadFolder": "https://drive.google.com/drive/folders/1vhBBqQhlJ9WQjr4zRXSKvzKUsjS6fExr"
+}
