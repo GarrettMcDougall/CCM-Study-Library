@@ -29,8 +29,8 @@ Program & Curriculum
 
 - Journal club: agenda → Journal Club; each article → its clinical domain (type "Journal article",
   presenter "Presenter: Dr. X", session "CCM Journal Club").
-- File names: "<Short descriptive title> (<Presenter or source>).<ext>", e.g.
-  "CRRT – AHD slides (Dr. Julian Owen).pdf". Trial acronyms first for articles.
+- File names: every file that goes into a topic folder gets a consistent name, whatever it was called
+  when it arrived (see "Naming convention" below).
 - Upload with disableConversionToGoogleType=true. The root folder is shared "anyone with link", files inherit it.
 - Google Drive links in emails: copy the file into the topic folder with copy_file (keeps the library self-contained).
   If the copy fails, list it as a Link item using the original URL.
@@ -39,11 +39,34 @@ Program & Curriculum
   in the summary so he can drag it into the folder.
 - Duplicates: before uploading, search the target folder for the same title; skip if present.
 
+## Naming convention (applies to email attachments AND To Be Sorted uploads)
+Use an en dash (–) with spaces as the separator. Keep the original file extension. No dates, initials-only
+names, "final/v2/copy" suffixes, underscores or ALL CAPS (trial acronyms excepted).
+- Lecture slides / handouts:  "<Topic> – AHD slides (Dr. First Last).pdf"
+                              "<Topic> – Handout (Dr. First Last).docx"
+- Journal articles:           "<TRIAL ACRONYM> – <Short title> (<Journal> <Year>).pdf"
+                              No acronym → "<Short title> (<Journal> <Year>).pdf"
+- Guidelines / consensus:     "<Society> – <Topic> (<Journal or Org> <Year>).pdf"
+- Reviews / reading:          "<Short title> – <Review type> (<Journal> <Year>).pdf"
+- Journal club agendas:       "JC YYYY-MM-DD – Agenda (<Trial 1>; <Trial 2>).pdf"  (the only names with a date)
+- Calculators / tools:        "<Tool name> – <Variant>.xlsm"
+- Program documents:          "<Program> <Document name> <Year>.pdf"
+Examples already in the library: "CRRT – AHD slides (Dr. Julian Owen).pdf",
+"SODa-BIC – Sodium Bicarbonate for Metabolic Acidosis and Shock (NEJM 2026).pdf",
+"EAST CPG – Renal Trauma.pdf", "JC 2026-11-17 – Agenda (SODa-BIC; VASSPR).pdf".
+
+When the original name is not informative (e.g. "NEJMoa2516225.pdf", "jama_peltan_2026_oi_…pdf",
+"Slides.pptx", "Presentation1.pptx", "Document (3).pdf", "IMG_1234.jpg", "scan.pdf", hashes or DOIs),
+read the file's contents (read_file_content on the Drive copy, or open the downloaded file) and take the
+title, trial name, journal, year and speaker from the title slide / first page. If the contents still don't
+make the topic clear, use the email subject or sender context, and flag it in the summary as "renamed — please check".
+The library item's "title" is the new file name without its extension.
+
 ## To Be Sorted folder (uploads from fellows)
 Folder ID: tools/folders.json → "To Be Sorted". Anyone with the link can upload here.
 Each run, list its files (search_files with parentId). For each file not already in processed.json "driveFiles":
 - Open/read enough to identify topic, presenter and date (file name, first pages). Skip and flag anything with patient information.
-- copy_file it into the right topic folder with a clean name (naming rule above), then add it to library.json.
+- copy_file it into the right topic folder under a name that follows the naming convention (rename from contents if needed), then add it to library.json.
 - Try trash_file on the original; if Drive refuses (files uploaded by others often can't be changed), leave it.
 - Add the original file ID to processed.json "driveFiles" either way, so it is never added twice.
 
